@@ -1,4 +1,4 @@
-## Resources
+## WCAG Resources
 
 * [IBM Accessibility Checklist Version 7.0](http://www-03.ibm.com/able/guidelines/ci162/accessibility_checklist.html)
 * [NZGOVT: Web Accessibility Standard 1.0 Assessment Guide](http://govtnz.github.io/web-standards/guidance/assessment-guides/web-a11y-standard-assessment-guide.html)
@@ -8,6 +8,11 @@
 * [VIGET: Interactive WCAG 2.0](http://code.viget.com/interactive-wcag/)
 * [WebAIM's WCAG 2.0 Checklist](http://webaim.org/standards/wcag/checklist)
 * [My WCAG 2 Quick Start Guide](https://aduggin.github.io/wcag/)
+
+## Related Resources
+* [18F Accessibility Guide](https://accessibility.18f.gov/)
+* [RGAA 3 2016 - Criteria - English translation](http://disic.github.io/rgaa_referentiel_en/criteria.html)
+* [WebAIR: Web Accessibility Information Resource](https://www.cs.york.ac.uk/hci/webair/index.htm)
 
 ## Quicklinks
 ### [[Perceivable|perceivable]]

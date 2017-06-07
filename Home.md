@@ -5,8 +5,20 @@
 * [Wuhcag: WCAG 2.0 checklists](https://www.wuhcag.com/wcag-checklist/)
 * [My WCAG 2 Quick Start Guide](https://aduggin.github.io/wcag/)
 
-
 ## Quicklinks
 ### [[Perceivable|perceivable]]
+#### [[1.1 Text Alternatives|]]
 * [[1.1.1 Non-text Content|]] (A)
 * [[insert|]] (A)
+
+### [[Operable]]
+* [[2.1.1 Keyboard|]] (A)
+* [[insert|]] (A)
+
+### [[Understandable]]
+* [[3.1.1 Language of Page|]] (A)
+* [[insert|]] (A)
+
+### [[Robust]]
+* [[4.1.1 Parsing|]] (A)
+* [[4.1.2 Name, Role, Value|]] (A)

@@ -6,6 +6,7 @@
 * [Wuhcag: WCAG 2.0 checklists](https://www.wuhcag.com/wcag-checklist/)
 * [emerge: WCAG Checklist](http://www.wcagchecklist.com/)
 * [VIGET: Interactive WCAG 2.0](http://code.viget.com/interactive-wcag/)
+* [WebAIM's WCAG 2.0 Checklist](http://webaim.org/standards/wcag/checklist)
 * [My WCAG 2 Quick Start Guide](https://aduggin.github.io/wcag/)
 
 ## Quicklinks

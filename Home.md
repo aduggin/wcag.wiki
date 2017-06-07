@@ -1,7 +1,8 @@
 ## Resources
 
-* [NZGOVT: Web Accessibility Standard 1.0 Assessment Guide](http://govtnz.github.io/web-standards/guidance/assessment-guides/web-a11y-standard-assessment-guide.html)
 * [IBM Accessibility Checklist Version 7.0](http://www-03.ibm.com/able/guidelines/ci162/accessibility_checklist.html)
+* [NZGOVT: Web Accessibility Standard 1.0 Assessment Guide](http://govtnz.github.io/web-standards/guidance/assessment-guides/web-a11y-standard-assessment-guide.html)
+* [OGCIO : Web Accessibility Handbook](https://www.ogcio.gov.hk/en/community/web_accessibility/handbook/)
 * [Wuhcag: WCAG 2.0 checklists](https://www.wuhcag.com/wcag-checklist/)
 * [emerge: WCAG Checklist](http://www.wcagchecklist.com/)
 * [VIGET: Interactive WCAG 2.0](http://code.viget.com/interactive-wcag/)

@@ -9,3 +9,4 @@
 ## Quicklinks
 ### [[Perceivable|perceivable]]
 * [[1.1.1 Non-text Content|]] (A)
+* [[insert|]] (A)
